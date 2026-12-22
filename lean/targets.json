@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "7c2d143f06e044f5cb2e0a65255ef1330ab1935a6ab706d72ace23d0bae35c94",
-      "source": {
-        "revision": "798ae0e77fa5a70ef320a3d83390f0a255084157",
-        "path": "README.md",
-        "sha256": "7ea2c0898f9a4dd1f1826512bf8f65a1cc2bbffb9d40c527903eb924b9685d87",
-        "authors": [
-          "George E. Andrews",
-          "Mohamed El Bachraoui"
-        ],
-        "locator": "Page 12, Section 6, Remark 1",
-        "prior_credit": "George E. Andrews and Mohamed El Bachraoui state this period in Remark 1 of the selected edition as an example showing that the period of their Theorem 2 need not be the least one. Theorem 2 of the same edition proves the period two hundred and ten for this series."
-      },
       "reading": {
         "en": {
           "statement": "Let $G_5(q)=\\sum_{n\\ge0}G(5,n)q^n=\\sum_{n\\ge0}q^{2n+1}\\frac{(-q^{2n+10},q^{2n+2};q^2)_\\infty}{(q^{2n+1},-q^{2n+1};q^2)_\\infty}$. Then $G(5,n+70)=G(5,n)$ for every $n\\ge0$, whereas $2N_5=2\\operatorname{lcm}(1,3,5,7)=210$. Hence the period $2N_k$ of Theorem 2 is not always the least period.",
@@ -36,7 +23,44 @@
           "title": "参数为五的带符号双色划分级数的周期七十",
           "value": "该例说明定理 2 的一般周期可以大于这些带符号划分计数的真实周期，此处相差三倍。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The coefficient of degree zero is zero by the convention of Definition 2, and the product formula also gives zero there. The claim covers every index from zero upward.",
+        "correspondence": {
+          "conclusion": "Each coefficient equals the coefficient seventy places later, and twice the least common multiple of one, three, five and seven is two hundred and ten.",
+          "correspondence": "The coefficient of degree N of the infinite product formula equals gCoeff 5 N, since every omitted factor has degree above N and a summand of index n starts at degree two n plus one. The period seventy becomes equality of gCoeff 5 at indices that differ by seventy, and periodBase 5 is the least common multiple that the edition defines in equation 1.16.",
+          "definitions": "plusPoch a n and minusPoch a n are the finite products of the factors one plus, respectively one minus, a power of q, with exponents starting at a and increasing by two. invOne inverts a series whose coefficient of degree zero is one. gTerm k N n is the summand of index n of the series with parameter k, keeping the factors with index at most N, and gCoeff k N sums the coefficients of degree N of these summands for n up to N. periodBase k is the least common multiple of the odd numbers from one up to two k minus three.",
+          "hypotheses": "No hypotheses; the series with parameter five is fixed by its product formula.",
+          "reviewer": "site-review-W-bl20_yEP-g8EywexRdcSP6qmcDVXgI8u-YB3c17-M",
+          "scope": "The single series with parameter five. The general least-period problem, which the edition leaves aside, is not claimed.",
+          "source_statement": "Page 12, Section 6, Remark 1: when k = 5, the coefficients of G_5(q) have period 70, whereas 2N_5 = 210"
+        },
+        "dependencies": "Mathlib with file-scope definitions of finite q-Pochhammer products, the inverse of a power series whose coefficient of degree zero is one, Ramanujan's mock theta function omega, the limit series C of the two-color partition series, the signed series with a parameter, the least common multiple of the first odd numbers and eventual periodicity modulo an integer.",
+        "domains": "Coefficients are integers indexed by natural numbers. The series are formal power series with integer coefficients.",
+        "evidence": {
+          "audit_sha256": "34b76b82229bdd20fd8b7aaa3ecf0bc153315907d9a6c30682f15df0a66b9b8d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a9cda086da62aea6912b80fa7d17ed8d8dd739f56102b2da92e8f7fe05a2c0e4"
+        },
+        "nonvacuity": "The statement concerns one explicit series and one explicit number and has no hypotheses.",
+        "preparer": "site-publication-798ae0e77fa5a70ef320a3d83390f0a255084157",
+        "reviewer": "site-review-W-bl20_yEP-g8EywexRdcSP6qmcDVXgI8u-YB3c17-M",
+        "source_sha256": "7ea2c0898f9a4dd1f1826512bf8f65a1cc2bbffb9d40c527903eb924b9685d87",
+        "target_digest": "7c2d143f06e044f5cb2e0a65255ef1330ab1935a6ab706d72ace23d0bae35c94"
+      },
+      "source": {
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Page 12, Section 6, Remark 1",
+        "path": "README.md",
+        "prior_credit": "George E. Andrews and Mohamed El Bachraoui state this period in Remark 1 of the selected edition as an example showing that the period of their Theorem 2 need not be the least one. Theorem 2 of the same edition proves the period two hundred and ten for this series.",
+        "revision": "798ae0e77fa5a70ef320a3d83390f0a255084157",
+        "sha256": "7ea2c0898f9a4dd1f1826512bf8f65a1cc2bbffb9d40c527903eb924b9685d87"
+      },
+      "state": "ready",
+      "target_digest": "7c2d143f06e044f5cb2e0a65255ef1330ab1935a6ab706d72ace23d0bae35c94"
     }
   }
 }
