@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At degree zero the exterior monomial in the partition and shifted mock theta series ensures coefficient zero. Low positive degrees and all natural indices remain included in the formula.",
+      "clause": "source-claim",
+      "conclusion": "Every coefficient agrees with the coefficient seventy places later, and the general period from Theorem 2 evaluates to two hundred and ten. No general minimal-period classification is asserted.",
+      "definitions": "The integer power series factors have positive exponents. All denominator factors have constant coefficient one so the inverse computed using the unit one is the genuine inverse. Truncating factors beyond the desired degree does not alter that coefficient.",
+      "dependencies": "The frozen exact input compiled warning-free with Lean 4.35.0 and Mathlib at trust zero. The dependency on Mathlib PowerSeries inverse is justified by the unit constant coefficient of every denominator.",
+      "hypotheses": "Every degree is allowed including zero, and all sums range over natural indices. Terms with initial degree exceeding the desired coefficient contribute zero; the finite-coordinate definitions retain all remaining terms.",
+      "nonvacuity": "The defining power series have actual integer coefficients obtained from products and inverses with unit constant. The coefficient of degree one of each of the three relevant series is one, as checked independently.",
+      "quantifiers": "All nonnegative coefficient positions in the signed sequence for fixed parameter five are quantified. The definition of the period base uses this fixed parameter and the finite set of odd integers through seven.",
+      "scope_and_credit": "The authors Andrews and El Bachraoui state this concrete example in Remark 1 without a separate written proof. Theorem 2 supplies the larger period and fixed finite comparisons supply a supplementary check.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a9cda086da62aea6912b80fa7d17ed8d8dd739f56102b2da92e8f7fe05a2c0e4",
+  "repository": "lean4human/L4H-20261222-075320-9BEE-SignedTwoColorPartitionSeriesParameterFivePeriodSeventy",
+  "reviewer_operation": "site-review-W-bl20_yEP-g8EywexRdcSP6qmcDVXgI8u-YB3c17-M",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Remark 1 on page twelve explicitly gives period seventy for parameter five. Definition 2 and equation 1.3 specify the weighted series with a positive-sign even product in the numerator, a negative-sign even product, and both odd-sign products in the denominator. The target reproduces the coefficient formula and the least common multiple of the four odd numbers from one to seven. Theorem 2 proves the period two hundred and ten for all coefficients. An independent integer polynomial expansion through degree four hundred and twenty found all 351 available comparisons at offset seventy and all 211 comparisons at offset two hundred ten equal. In particular the first full period covers every residue needed for reduction by Theorem 2. The checked proper divisors of seventy also fail the period condition on this block. The source explicitly does not investigate the general least-period question, which the target does not require. The integer power series factors have positive exponents. All denominator factors have constant coefficient one so the inverse computed using the unit one is the genuine inverse. Truncating factors beyond the desired degree does not alter that coefficient. Every coefficient agrees with the coefficient seventy places later, and the general period from Theorem 2 evaluates to two hundred and ten. No general minimal-period classification is asserted.",
+  "source_digest": "7ea2c0898f9a4dd1f1826512bf8f65a1cc2bbffb9d40c527903eb924b9685d87",
+  "target_id": "proposition"
+}
