@@ -9,5 +9,34 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-075320-9BEE-SignedTwoColorPartitionSeriesParameterFivePeriodSeventy",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "7c2d143f06e044f5cb2e0a65255ef1330ab1935a6ab706d72ace23d0bae35c94",
+      "source": {
+        "revision": "798ae0e77fa5a70ef320a3d83390f0a255084157",
+        "path": "README.md",
+        "sha256": "7ea2c0898f9a4dd1f1826512bf8f65a1cc2bbffb9d40c527903eb924b9685d87",
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Page 12, Section 6, Remark 1",
+        "prior_credit": "George E. Andrews and Mohamed El Bachraoui state this period in Remark 1 of the selected edition as an example showing that the period of their Theorem 2 need not be the least one. Theorem 2 of the same edition proves the period two hundred and ten for this series."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G_5(q)=\\sum_{n\\ge0}G(5,n)q^n=\\sum_{n\\ge0}q^{2n+1}\\frac{(-q^{2n+10},q^{2n+2};q^2)_\\infty}{(q^{2n+1},-q^{2n+1};q^2)_\\infty}$. Then $G(5,n+70)=G(5,n)$ for every $n\\ge0$, whereas $2N_5=2\\operatorname{lcm}(1,3,5,7)=210$. Hence the period $2N_k$ of Theorem 2 is not always the least period.",
+          "title": "Period seventy of the signed two-color partition series with parameter five",
+          "value": "The example shows that the general period of Theorem 2 can exceed the true period of these signed partition counts, here by a factor of three."
+        },
+        "zh": {
+          "statement": "设 $G_5(q)=\\sum_{n\\ge0}G(5,n)q^n=\\sum_{n\\ge0}q^{2n+1}\\frac{(-q^{2n+10},q^{2n+2};q^2)_\\infty}{(q^{2n+1},-q^{2n+1};q^2)_\\infty}$。则对每个 $n\\ge0$ 有 $G(5,n+70)=G(5,n)$，而 $2N_5=2\\operatorname{lcm}(1,3,5,7)=210$。因此定理 2 给出的周期 $2N_k$ 不一定是最小周期。",
+          "title": "参数为五的带符号双色划分级数的周期七十",
+          "value": "该例说明定理 2 的一般周期可以大于这些带符号划分计数的真实周期，此处相差三倍。"
+        }
+      }
+    }
+  }
 }
